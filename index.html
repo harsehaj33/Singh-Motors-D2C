@@ -1,0 +1,1420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Singh Motors — Clutch Plates, Motor Parts & Bearings | New Delhi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --cream:     #F5F0E8;
+  --cream-dk:  #EDE6D9;
+  --off-white: #FDFAF5;
+  --gunmetal:  #1E1E1E;
+  --dark:      #141414;
+  --crimson:   #8B1A1A;
+  --crimson-dk:#6B1212;
+  --gold:      #C8880A;
+  --gold-lt:   #D99B20;
+  --mid:       #4A4A4A;
+  --light:     #767676;
+  --border:    #D8D0C4;
+  --border-dk: #C0B8AC;
+  --white:     #FFFFFF;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Source Sans 3', sans-serif;
+  background: var(--cream);
+  color: var(--gunmetal);
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ─── TOPBAR ─────────────────────────────── */
+.topbar {
+  background: var(--crimson);
+  padding: 7px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  color: rgba(255,255,255,0.9);
+  font-family: 'Source Sans 3', sans-serif;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+}
+.topbar a { color: inherit; text-decoration: none; }
+.topbar a:hover { text-decoration: underline; }
+.topbar-left { display: flex; gap: 28px; align-items: center; }
+.topbar-right { display: flex; gap: 20px; align-items: center; }
+.topbar-dot { opacity: 0.5; }
+
+/* ─── NAV ─────────────────────────────────── */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--gunmetal);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  height: 60px;
+  border-bottom: 3px solid var(--gold);
+}
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+.nav-logo img {
+  height: 40px;
+  width: 40px;
+  object-fit: contain;
+  border-radius: 50%;
+  background: var(--cream);
+  padding: 2px;
+}
+.nav-brand {
+  font-family: 'Oswald', sans-serif;
+  line-height: 1;
+}
+.nav-brand-main {
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--white);
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+.nav-brand-main span { color: var(--gold); }
+.nav-brand-sub {
+  font-size: 9.5px;
+  font-weight: 400;
+  color: rgba(255,255,255,0.45);
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-top: 2px;
+}
+.nav-links {
+  display: flex;
+  gap: 6px;
+  list-style: none;
+  align-items: center;
+}
+.nav-links a {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  color: rgba(255,255,255,0.7);
+  text-decoration: none;
+  padding: 8px 14px;
+  transition: color 0.15s;
+  letter-spacing: 0.3px;
+}
+.nav-links a:hover { color: #fff; }
+.nav-links .nav-cta {
+  background: var(--crimson);
+  color: #fff !important;
+  font-weight: 600;
+  padding: 8px 18px;
+  margin-left: 8px;
+  letter-spacing: 0.5px;
+}
+.nav-links .nav-cta:hover { background: var(--crimson-dk); }
+
+/* Hamburger */
+.hamburger {
+  display: none;
+  cursor: pointer;
+  flex-direction: column;
+  gap: 5px;
+  padding: 4px;
+}
+.hamburger span {
+  width: 22px; height: 2px;
+  background: rgba(255,255,255,0.8);
+  display: block; transition: 0.25s;
+}
+.mobile-menu {
+  display: none;
+  position: fixed;
+  top: 60px; left: 0; right: 0;
+  background: var(--dark);
+  padding: 20px 24px 28px;
+  border-bottom: 3px solid var(--gold);
+  z-index: 99;
+  flex-direction: column;
+  gap: 0;
+}
+.mobile-menu.open { display: flex; }
+.mobile-menu a {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  color: rgba(255,255,255,0.75);
+  text-decoration: none;
+  padding: 13px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  letter-spacing: 0.2px;
+}
+.mobile-menu a:hover { color: var(--gold); }
+.mobile-menu a.mobile-cta {
+  color: var(--gold) !important;
+  font-weight: 600;
+  border-bottom: none;
+  padding-top: 18px;
+}
+
+/* ─── HERO ─────────────────────────────────── */
+.hero {
+  background: var(--gunmetal);
+  display: grid;
+  grid-template-columns: 1fr 420px;
+  min-height: 480px;
+  align-items: center;
+}
+.hero-left {
+  padding: 60px 56px 60px 56px;
+  position: relative;
+}
+.hero-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 22px;
+}
+.hero-tag::before {
+  content: '';
+  display: block;
+  width: 24px; height: 2px;
+  background: var(--gold);
+}
+.hero-h1 {
+  font-family: 'Oswald', sans-serif;
+  font-size: clamp(44px, 5.5vw, 72px);
+  font-weight: 700;
+  line-height: 1.02;
+  color: var(--white);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 20px;
+}
+.hero-h1 em {
+  font-style: normal;
+  color: var(--crimson);
+}
+.hero-p {
+  font-size: 15.5px;
+  font-weight: 300;
+  color: rgba(255,255,255,0.6);
+  max-width: 420px;
+  line-height: 1.75;
+  margin-bottom: 32px;
+}
+.hero-actions {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 13.5px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-decoration: none;
+  padding: 12px 28px;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s, transform 0.1s;
+  border: none;
+  outline: none;
+}
+.btn-red {
+  background: var(--crimson);
+  color: #fff;
+}
+.btn-red:hover { background: var(--crimson-dk); transform: translateY(-1px); }
+.btn-gold-outline {
+  background: transparent;
+  color: var(--gold);
+  border: 1.5px solid var(--gold);
+}
+.btn-gold-outline:hover { background: rgba(200,136,10,0.12); }
+
+.hero-right {
+  background: #191919;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+}
+.hero-right::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, rgba(200,136,10,0.07) 0%, transparent 70%);
+}
+.hero-logo-img {
+  width: 280px;
+  height: 280px;
+  object-fit: contain;
+  position: relative;
+  z-index: 1;
+  filter: drop-shadow(0 4px 32px rgba(0,0,0,0.7));
+}
+.hero-stats {
+  display: flex;
+  gap: 36px;
+  margin-top: 44px;
+  padding-top: 32px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
+.stat-num {
+  font-family: 'Oswald', sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  color: var(--gold);
+  line-height: 1;
+}
+.stat-label {
+  font-size: 11px;
+  font-weight: 500;
+  color: rgba(255,255,255,0.4);
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-top: 3px;
+}
+
+/* ─── CATEGORIES STRIP ─────────────────────── */
+.cats-strip {
+  background: var(--cream-dk);
+  border-bottom: 1px solid var(--border);
+  border-top: 1px solid var(--border);
+  padding: 0 56px;
+  display: flex;
+  align-items: stretch;
+  overflow-x: auto;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.cats-strip::-webkit-scrollbar { display: none; }
+.cat-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 28px 16px 0;
+  margin-right: 28px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--mid);
+  white-space: nowrap;
+  cursor: pointer;
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+  transition: color 0.15s, border-color 0.15s;
+}
+.cat-item:hover { color: var(--crimson); border-bottom-color: var(--crimson); }
+.cat-item:first-child { padding-left: 0; }
+.cat-dot {
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: var(--gold);
+  flex-shrink: 0;
+}
+
+/* ─── SECTION WRAPPER ──────────────────────── */
+.section {
+  padding: 72px 56px;
+}
+.section-alt {
+  background: var(--off-white);
+}
+.section-dark {
+  background: var(--gunmetal);
+}
+.section-cream-dk {
+  background: var(--cream-dk);
+}
+
+.sec-header {
+  margin-bottom: 40px;
+}
+.sec-label {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 3.5px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 10px;
+}
+.sec-title {
+  font-family: 'Oswald', sans-serif;
+  font-size: clamp(28px, 3.5vw, 44px);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--gunmetal);
+  line-height: 1.1;
+}
+.sec-title em {
+  font-style: normal;
+  color: var(--crimson);
+}
+.section-dark .sec-title { color: var(--white); }
+.sec-desc {
+  margin-top: 12px;
+  font-size: 15px;
+  font-weight: 300;
+  color: var(--mid);
+  max-width: 560px;
+  line-height: 1.75;
+}
+.section-dark .sec-desc { color: rgba(255,255,255,0.5); }
+.rule {
+  width: 36px; height: 3px;
+  background: var(--crimson);
+  margin-top: 14px;
+}
+
+/* ─── PRODUCTS GRID ────────────────────────── */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: var(--border);
+  border: 1px solid var(--border);
+}
+.product-card {
+  background: var(--white);
+  padding: 32px 28px 28px;
+  position: relative;
+  transition: background 0.15s;
+}
+.product-card:hover {
+  background: #FEFCF8;
+}
+.product-card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+.product-icon-wrap {
+  width: 52px; height: 52px;
+  background: rgba(139,26,26,0.06);
+  border: 1px solid rgba(139,26,26,0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.product-icon-wrap svg { width: 28px; height: 28px; }
+.product-cat {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--light);
+}
+.product-name {
+  font-family: 'Oswald', sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--gunmetal);
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+.product-desc {
+  font-size: 13.5px;
+  color: var(--mid);
+  line-height: 1.7;
+  margin-bottom: 18px;
+  font-weight: 300;
+}
+.product-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.tag {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--crimson);
+  background: rgba(139,26,26,0.07);
+  padding: 3px 9px;
+  border: 1px solid rgba(139,26,26,0.15);
+  letter-spacing: 0.3px;
+}
+.product-bottom-rule {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 2px;
+  background: var(--gold);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.25s ease;
+}
+.product-card:hover .product-bottom-rule {
+  transform: scaleX(1);
+}
+
+/* ─── BRANDS ROW ───────────────────────────── */
+.brands-section {
+  background: var(--gunmetal);
+  padding: 28px 56px;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  overflow-x: auto;
+  border-top: 3px solid var(--gold);
+  -ms-overflow-style: none; scrollbar-width: none;
+}
+.brands-section::-webkit-scrollbar { display: none; }
+.brands-label-text {
+  font-family: 'Oswald', sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.35);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.brands-divider {
+  width: 1px;
+  height: 28px;
+  background: rgba(255,255,255,0.15);
+  flex-shrink: 0;
+}
+.brand-pill {
+  font-family: 'Oswald', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: rgba(255,255,255,0.55);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: color 0.15s;
+}
+.brand-pill:hover { color: var(--gold); }
+
+/* ─── WHY US ────────────────────────────────── */
+.why-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 72px;
+  align-items: start;
+}
+.why-items {
+  margin-top: 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+.why-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 24px 0;
+  border-bottom: 1px solid var(--border);
+}
+.why-item:last-child { border-bottom: none; }
+.why-icon {
+  width: 40px; height: 40px;
+  background: rgba(139,26,26,0.08);
+  border: 1px solid rgba(139,26,26,0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+.why-icon svg { width: 20px; height: 20px; }
+.why-title {
+  font-family: 'Oswald', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--gunmetal);
+  letter-spacing: 0.5px;
+  margin-bottom: 5px;
+}
+.why-body {
+  font-size: 14px;
+  color: var(--mid);
+  line-height: 1.7;
+  font-weight: 300;
+}
+
+/* right side panel */
+.why-panel {
+  background: var(--gunmetal);
+  padding: 44px 40px;
+  position: sticky;
+  top: 80px;
+}
+.why-panel-title {
+  font-family: 'Oswald', sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--white);
+  line-height: 1.15;
+  margin-bottom: 20px;
+}
+.why-panel-title em {
+  font-style: normal;
+  color: var(--gold);
+}
+.why-panel-body {
+  font-size: 14px;
+  font-weight: 300;
+  color: rgba(255,255,255,0.5);
+  line-height: 1.8;
+  margin-bottom: 32px;
+}
+.why-panel-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.1);
+  margin-bottom: 28px;
+}
+.why-stat {
+  background: #242424;
+  padding: 20px;
+}
+.why-stat-num {
+  font-family: 'Oswald', sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--gold);
+  line-height: 1;
+}
+.why-stat-label {
+  font-size: 11px;
+  font-weight: 500;
+  color: rgba(255,255,255,0.35);
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-top: 4px;
+}
+.why-panel-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--gold);
+  text-decoration: none;
+  letter-spacing: 0.3px;
+  transition: gap 0.15s;
+}
+.why-panel-cta:hover { gap: 14px; }
+
+/* ─── CONTACT ───────────────────────────────── */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 56px;
+  align-items: start;
+}
+.contact-info-block {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+.contact-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 20px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+.contact-row:last-child { border-bottom: none; }
+.contact-icon {
+  width: 36px; height: 36px;
+  background: rgba(200,136,10,0.12);
+  border: 1px solid rgba(200,136,10,0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+.contact-icon svg { width: 16px; height: 16px; }
+.contact-key {
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 4px;
+}
+.contact-val {
+  font-size: 15px;
+  font-weight: 400;
+  color: rgba(255,255,255,0.85);
+  line-height: 1.5;
+}
+.contact-val a {
+  color: inherit;
+  text-decoration: none;
+}
+.contact-val a:hover { color: var(--gold); }
+
+/* form */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.form-row-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.form-label {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.45);
+}
+.form-input, .form-select, .form-textarea {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.12);
+  color: rgba(255,255,255,0.85);
+  padding: 11px 14px;
+  outline: none;
+  transition: border-color 0.15s, background 0.15s;
+  width: 100%;
+  appearance: none;
+  -webkit-appearance: none;
+}
+.form-input::placeholder, .form-textarea::placeholder { color: rgba(255,255,255,0.2); }
+.form-input:focus, .form-select:focus, .form-textarea:focus {
+  border-color: var(--gold);
+  background: rgba(200,136,10,0.05);
+}
+.form-textarea { resize: vertical; min-height: 110px; }
+.form-select { cursor: pointer; }
+.form-select option { background: var(--dark); }
+.form-note {
+  font-size: 12px;
+  color: rgba(255,255,255,0.3);
+  margin-top: 2px;
+}
+.btn-submit {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  background: var(--crimson);
+  color: #fff;
+  border: none;
+  padding: 13px 32px;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  transition: background 0.15s;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  align-self: flex-start;
+  margin-top: 4px;
+}
+.btn-submit:hover { background: var(--crimson-dk); }
+
+/* ─── FOOTER ────────────────────────────────── */
+footer {
+  background: var(--dark);
+  border-top: 3px solid var(--crimson);
+}
+.footer-main {
+  padding: 52px 56px 44px;
+  display: grid;
+  grid-template-columns: 1.8fr 1fr 1fr 1fr;
+  gap: 40px;
+}
+.footer-logo-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+.footer-logo-row img {
+  height: 44px; width: 44px;
+  object-fit: contain;
+  border-radius: 50%;
+  background: var(--cream);
+  padding: 2px;
+}
+.footer-brand-name {
+  font-family: 'Oswald', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--white);
+  letter-spacing: 1.5px;
+}
+.footer-brand-name span { color: var(--gold); }
+.footer-tagline {
+  font-size: 13px;
+  font-weight: 300;
+  color: rgba(255,255,255,0.4);
+  line-height: 1.75;
+  max-width: 300px;
+  margin-bottom: 24px;
+}
+.footer-col-title {
+  font-family: 'Oswald', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: rgba(255,255,255,0.5);
+  margin-bottom: 16px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+.footer-links {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.footer-links li a {
+  font-size: 13px;
+  font-weight: 400;
+  color: rgba(255,255,255,0.45);
+  text-decoration: none;
+  transition: color 0.15s;
+  line-height: 1.4;
+}
+.footer-links li a:hover { color: rgba(255,255,255,0.8); }
+.footer-bottom {
+  padding: 16px 56px;
+  background: #0E0E0E;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.footer-copy {
+  font-size: 12px;
+  color: rgba(255,255,255,0.25);
+}
+.footer-cats {
+  font-size: 12px;
+  color: rgba(255,255,255,0.2);
+  letter-spacing: 1px;
+}
+.footer-cats span { color: rgba(255,255,255,0.1); margin: 0 6px; }
+
+/* ─── RESPONSIVE ─────────────────────────────── */
+@media (max-width: 900px) {
+  .topbar { display: none; }
+
+  nav { padding: 0 20px; }
+  .nav-links { display: none; }
+  .hamburger { display: flex; }
+
+  .hero {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+  .hero-left {
+    padding: 40px 24px 32px;
+    order: 2;
+  }
+  .hero-right {
+    order: 1;
+    padding: 32px 24px 28px;
+    min-height: 220px;
+  }
+  .hero-logo-img {
+    width: 180px; height: 180px;
+  }
+  .hero-h1 { font-size: 42px; }
+  .hero-stats {
+    gap: 24px;
+    padding-top: 24px;
+    margin-top: 28px;
+  }
+  .stat-num { font-size: 24px; }
+
+  .cats-strip { padding: 0 20px; }
+
+  .section { padding: 48px 20px; }
+
+  .products-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .brands-section { padding: 20px 20px; }
+
+  .why-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+  .why-panel { position: static; }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .footer-main {
+    grid-template-columns: 1fr 1fr;
+    padding: 36px 20px 28px;
+    gap: 28px;
+  }
+  .footer-bottom { padding: 14px 20px; flex-direction: column; gap: 6px; text-align: center; }
+}
+
+@media (max-width: 560px) {
+  .products-grid { grid-template-columns: 1fr; }
+  .form-row-2 { grid-template-columns: 1fr; }
+  .footer-main { grid-template-columns: 1fr; }
+  .hero-h1 { font-size: 36px; }
+  .why-panel-stats { grid-template-columns: 1fr 1fr; }
+}
+</style>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  <div class="topbar-left">
+    <span>📍 New Delhi, India</span>
+    <span class="topbar-dot">·</span>
+    <a href="tel:+91XXXXXXXXXX">📞 +91 XXXXX XXXXX</a>
+    <span class="topbar-dot">·</span>
+    <span>Mon–Sat &nbsp;9 AM – 7 PM</span>
+  </div>
+  <div class="topbar-right">
+    <a href="mailto:info@singhmotors.in">info@singhmotors.in</a>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="#">
+    <img src="1782304755576_image.png" alt="Singh Motors Logo">
+    <div class="nav-brand">
+      <div class="nav-brand-main"><span>Singh</span> Motors</div>
+      <div class="nav-brand-sub">Clutch · Parts · Bearings</div>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#products">Products</a></li>
+    <li><a href="#brands">Brands</a></li>
+    <li><a href="#about">About Us</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#contact" class="nav-cta">Get a Quote</a></li>
+  </ul>
+  <div class="hamburger" onclick="document.querySelector('.mobile-menu').classList.toggle('open')">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu">
+  <a href="#products" onclick="this.parentElement.classList.remove('open')">Products</a>
+  <a href="#brands" onclick="this.parentElement.classList.remove('open')">Brands</a>
+  <a href="#about" onclick="this.parentElement.classList.remove('open')">About Us</a>
+  <a href="#contact" onclick="this.parentElement.classList.remove('open')">Contact</a>
+  <a href="#contact" class="mobile-cta" onclick="this.parentElement.classList.remove('open')">Get a Quote →</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-left">
+    <div class="hero-tag">Trusted Since 1995 · New Delhi</div>
+    <h1 class="hero-h1">
+      Genuine Parts.<br>
+      <em>Honest</em> Pricing.<br>
+      Fast Supply.
+    </h1>
+    <p class="hero-p">We stock clutch plates, motor parts, and precision bearings for all vehicles — passenger, commercial, and heavy-duty. Call us or walk in, we'll find the right part.</p>
+    <div class="hero-actions">
+      <a href="#products" class="btn btn-red">Browse Products</a>
+      <a href="#contact" class="btn btn-gold-outline">Call / WhatsApp</a>
+    </div>
+    <div class="hero-stats">
+      <div>
+        <div class="stat-num">30+</div>
+        <div class="stat-label">Years in Business</div>
+      </div>
+      <div>
+        <div class="stat-num">500+</div>
+        <div class="stat-label">Products in Stock</div>
+      </div>
+      <div>
+        <div class="stat-num">10,000+</div>
+        <div class="stat-label">Customers Served</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <img class="hero-logo-img" src="1782304755576_image.png" alt="Singh Motors">
+  </div>
+</section>
+
+<!-- CATEGORY STRIP -->
+<div class="cats-strip">
+  <a class="cat-item" href="#products"><span class="cat-dot"></span>Clutch Plates</a>
+  <a class="cat-item" href="#products"><span class="cat-dot"></span>Bearings</a>
+  <a class="cat-item" href="#products"><span class="cat-dot"></span>Pressure Plates</a>
+  <a class="cat-item" href="#products"><span class="cat-dot"></span>Release Bearings</a>
+  <a class="cat-item" href="#products"><span class="cat-dot"></span>Motor Parts</a>
+  <a class="cat-item" href="#products"><span class="cat-dot"></span>Transmission Parts</a>
+  <a class="cat-item" href="#contact"><span class="cat-dot"></span>Request a Part</a>
+</div>
+
+<!-- PRODUCTS -->
+<section class="section" id="products">
+  <div class="sec-header">
+    <div class="sec-label">What We Stock</div>
+    <h2 class="sec-title">Our <em>Products</em></h2>
+    <p class="sec-desc">All parts are sourced from verified manufacturers and authorised distributors. If you don't see what you need, call us — our inventory is larger than what's listed here.</p>
+    <div class="rule"></div>
+  </div>
+
+  <div class="products-grid">
+
+    <!-- Clutch Plates -->
+    <div class="product-card">
+      <div class="product-card-top">
+        <div class="product-icon-wrap">
+          <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="14" cy="14" r="12" stroke="#8B1A1A" stroke-width="1.5"/>
+            <circle cx="14" cy="14" r="7.5" stroke="#C8880A" stroke-width="1" stroke-dasharray="3 2"/>
+            <circle cx="14" cy="14" r="2.5" fill="#8B1A1A"/>
+            <circle cx="8"  cy="8"  r="1.5" fill="#8B1A1A" opacity=".5"/>
+            <circle cx="20" cy="8"  r="1.5" fill="#8B1A1A" opacity=".5"/>
+            <circle cx="8"  cy="20" r="1.5" fill="#8B1A1A" opacity=".5"/>
+            <circle cx="20" cy="20" r="1.5" fill="#8B1A1A" opacity=".5"/>
+          </svg>
+        </div>
+        <div class="product-cat">Drivetrain</div>
+      </div>
+      <div class="product-name">Clutch Plates</div>
+      <p class="product-desc">High-friction, heat-resistant clutch discs for cars, trucks, and commercial vehicles. Smooth engagement and long service life.</p>
+      <div class="product-tags">
+        <span class="tag">Passenger Cars</span>
+        <span class="tag">Commercial</span>
+        <span class="tag">Heavy Duty</span>
+      </div>
+      <div class="product-bottom-rule"></div>
+    </div>
+
+    <!-- Bearings -->
+    <div class="product-card">
+      <div class="product-card-top">
+        <div class="product-icon-wrap">
+          <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="14" cy="14" r="9" stroke="#8B1A1A" stroke-width="1.5"/>
+            <circle cx="14" cy="14" r="5" stroke="#C8880A" stroke-width="1"/>
+            <circle cx="14" cy="14" r="2" fill="#8B1A1A"/>
+            <circle cx="14" cy="6" r="1.5" fill="#C8880A"/>
+            <circle cx="14" cy="22" r="1.5" fill="#C8880A"/>
+            <circle cx="6"  cy="14" r="1.5" fill="#C8880A"/>
+            <circle cx="22" cy="14" r="1.5" fill="#C8880A"/>
+          </svg>
+        </div>
+        <div class="product-cat">Bearings</div>
+      </div>
+      <div class="product-name">Bearings</div>
+      <p class="product-desc">Ball bearings, roller bearings, and tapered bearings for every application. Precision tolerance, all load ratings, multiple sizes.</p>
+      <div class="product-tags">
+        <span class="tag">Ball Bearings</span>
+        <span class="tag">Roller</span>
+        <span class="tag">Tapered</span>
+      </div>
+      <div class="product-bottom-rule"></div>
+    </div>
+
+    <!-- Motor Parts -->
+    <div class="product-card">
+      <div class="product-card-top">
+        <div class="product-icon-wrap">
+          <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="4" y="10" width="20" height="8" rx="1" stroke="#8B1A1A" stroke-width="1.5"/>
+            <rect x="7" y="6"  width="4" height="4" rx="0.5" stroke="#C8880A" stroke-width="1"/>
+            <rect x="17" y="6" width="4" height="4" rx="0.5" stroke="#C8880A" stroke-width="1"/>
+            <rect x="7" y="18" width="4" height="4" rx="0.5" stroke="#C8880A" stroke-width="1"/>
+            <rect x="17" y="18" width="4" height="4" rx="0.5" stroke="#C8880A" stroke-width="1"/>
+            <line x1="10" y1="14" x2="18" y2="14" stroke="#8B1A1A" stroke-width="1.5" stroke-linecap="round"/>
+            <circle cx="10" cy="14" r="1.5" fill="#C8880A"/>
+            <circle cx="18" cy="14" r="1.5" fill="#C8880A"/>
+          </svg>
+        </div>
+        <div class="product-cat">Engine</div>
+      </div>
+      <div class="product-name">Motor Parts</div>
+      <p class="product-desc">Engine and motor components — pistons, rings, gaskets, oil seals — for domestic and imported vehicles. Wide range available.</p>
+      <div class="product-tags">
+        <span class="tag">Pistons & Rings</span>
+        <span class="tag">Gaskets</span>
+        <span class="tag">Oil Seals</span>
+      </div>
+      <div class="product-bottom-rule"></div>
+    </div>
+
+    <!-- Pressure Plates -->
+    <div class="product-card">
+      <div class="product-card-top">
+        <div class="product-icon-wrap">
+          <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="14" cy="14" r="10" stroke="#8B1A1A" stroke-width="1.5"/>
+            <path d="M14 4 L16 10 L14 12 L12 10 Z" fill="#C8880A" opacity=".8"/>
+            <path d="M24 14 L18 16 L16 14 L18 12 Z" fill="#C8880A" opacity=".8"/>
+            <path d="M14 24 L12 18 L14 16 L16 18 Z" fill="#C8880A" opacity=".8"/>
+            <path d="M4 14 L10 12 L12 14 L10 16 Z" fill="#C8880A" opacity=".8"/>
+            <circle cx="14" cy="14" r="3.5" fill="#8B1A1A"/>
+          </svg>
+        </div>
+        <div class="product-cat">Drivetrain</div>
+      </div>
+      <div class="product-name">Pressure Plates</div>
+      <p class="product-desc">Precision-machined pressure plates that maintain consistent clamping force across varying temperatures and load conditions.</p>
+      <div class="product-tags">
+        <span class="tag">Diaphragm</span>
+        <span class="tag">Coil Spring</span>
+      </div>
+      <div class="product-bottom-rule"></div>
+    </div>
+
+    <!-- Release Bearings -->
+    <div class="product-card">
+      <div class="product-card-top">
+        <div class="product-icon-wrap">
+          <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="14" cy="14" r="10" stroke="#8B1A1A" stroke-width="1.5"/>
+            <circle cx="14" cy="14" r="5"  stroke="#C8880A" stroke-width="1"/>
+            <circle cx="14" cy="14" r="2"  fill="#8B1A1A"/>
+            <line x1="14" y1="4"  x2="14" y2="9"  stroke="#C8880A" stroke-width="1.5" stroke-linecap="round"/>
+            <line x1="14" y1="19" x2="14" y2="24" stroke="#C8880A" stroke-width="1.5" stroke-linecap="round"/>
+            <line x1="4"  y1="14" x2="9"  y2="14" stroke="#C8880A" stroke-width="1.5" stroke-linecap="round"/>
+            <line x1="19" y1="14" x2="24" y2="14" stroke="#C8880A" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="product-cat">Clutch System</div>
+      </div>
+      <div class="product-name">Release Bearings</div>
+      <p class="product-desc">Smooth-action release bearings that reduce clutch pedal effort and eliminate chatter. Compatible with all major vehicle makes.</p>
+      <div class="product-tags">
+        <span class="tag">Hydraulic</span>
+        <span class="tag">Mechanical</span>
+      </div>
+      <div class="product-bottom-rule"></div>
+    </div>
+
+    <!-- Transmission Parts -->
+    <div class="product-card">
+      <div class="product-card-top">
+        <div class="product-icon-wrap">
+          <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="5" y="9" width="18" height="10" rx="1.5" stroke="#8B1A1A" stroke-width="1.5"/>
+            <path d="M9 13 L12 13 L14 17 L16 13 L19 13" stroke="#C8880A" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            <circle cx="9"  cy="9"  r="1.5" fill="#8B1A1A" opacity=".6"/>
+            <circle cx="19" cy="9"  r="1.5" fill="#8B1A1A" opacity=".6"/>
+            <circle cx="9"  cy="19" r="1.5" fill="#8B1A1A" opacity=".6"/>
+            <circle cx="19" cy="19" r="1.5" fill="#8B1A1A" opacity=".6"/>
+          </svg>
+        </div>
+        <div class="product-cat">Transmission</div>
+      </div>
+      <div class="product-name">Transmission Parts</div>
+      <p class="product-desc">Gearbox synchros, shift forks, and transmission bearings for smooth, precise gear changes that hold up under daily use.</p>
+      <div class="product-tags">
+        <span class="tag">Synchro Rings</span>
+        <span class="tag">Shift Forks</span>
+        <span class="tag">Gearbox Bearings</span>
+      </div>
+      <div class="product-bottom-rule"></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- BRANDS -->
+<div class="brands-section" id="brands">
+  <div class="brands-label-text">Brands we stock</div>
+  <div class="brands-divider"></div>
+  <div class="brand-pill">LUK</div>
+  <div class="brand-pill">VALEO</div>
+  <div class="brand-pill">SKF</div>
+  <div class="brand-pill">FAG</div>
+  <div class="brand-pill">NSK</div>
+  <div class="brand-pill">EXEDY</div>
+  <div class="brand-pill">SACHS</div>
+  <div class="brand-pill">NTN</div>
+</div>
+
+<!-- WHY US -->
+<section class="section section-cream-dk" id="about">
+  <div class="why-grid">
+    <div class="why-left">
+      <div class="sec-header">
+        <div class="sec-label">Why Singh Motors</div>
+        <h2 class="sec-title">We Know <em>Parts</em></h2>
+        <p class="sec-desc">We've been supplying the right part at the right time since 1995. Our business runs on product knowledge and honest dealing — nothing more.</p>
+        <div class="rule"></div>
+      </div>
+      <div class="why-items">
+        <div class="why-item">
+          <div class="why-icon">
+            <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M10 2L12 7H17L13 10.5L14.5 16L10 13L5.5 16L7 10.5L3 7H8L10 2Z" stroke="#8B1A1A" stroke-width="1.3" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div>
+            <div class="why-title">Genuine Parts Only</div>
+            <p class="why-body">Every product we sell is sourced from authorised distributors. No grey-market goods, no counterfeits — this has been our policy since day one.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <div class="why-icon">
+            <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="10" cy="10" r="8" stroke="#8B1A1A" stroke-width="1.3"/>
+              <path d="M7 10L9 12L13 8" stroke="#8B1A1A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div>
+            <div class="why-title">We'll Find the Right Fit</div>
+            <p class="why-body">Not sure which part fits your vehicle or application? Our team has been doing this for decades. Tell us the make, model, and year — we'll handle the rest.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <div class="why-icon">
+            <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="3" y="4" width="14" height="12" rx="1.5" stroke="#8B1A1A" stroke-width="1.3"/>
+              <line x1="7" y1="9"  x2="13" y2="9"  stroke="#8B1A1A" stroke-width="1.3" stroke-linecap="round"/>
+              <line x1="7" y1="12" x2="11" y2="12" stroke="#8B1A1A" stroke-width="1.3" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div>
+            <div class="why-title">Large Stock, Same-Day Ready</div>
+            <p class="why-body">We keep a large inventory so most orders are ready the same day. No long waits and no back-orders that leave your vehicle sitting idle.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <div class="why-icon">
+            <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M3 6L10 2L17 6V14L10 18L3 14V6Z" stroke="#8B1A1A" stroke-width="1.3" stroke-linejoin="round"/>
+              <path d="M10 2V18M3 6L17 14M17 6L3 14" stroke="#8B1A1A" stroke-width="0.8" stroke-linecap="round" opacity=".4"/>
+            </svg>
+          </div>
+          <div>
+            <div class="why-title">Bulk & Trade Orders Welcome</div>
+            <p class="why-body">We work with workshops, fleet operators, and traders across Delhi NCR. Call us for competitive pricing on bulk orders and regular supply arrangements.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="why-right">
+      <div class="why-panel">
+        <div class="why-panel-title">
+          Three Decades of<br><em>Reliable Supply</em>
+        </div>
+        <p class="why-panel-body">
+          Singh Motors started as a small counter in New Delhi's parts market in 1995. Since then, we've grown by doing one thing well: stocking quality parts and knowing what we're talking about. We don't sell online hype. We sell parts that work.
+        </p>
+        <div class="why-panel-stats">
+          <div class="why-stat">
+            <div class="why-stat-num">30+</div>
+            <div class="why-stat-label">Years Running</div>
+          </div>
+          <div class="why-stat">
+            <div class="why-stat-num">500+</div>
+            <div class="why-stat-label">SKUs in Stock</div>
+          </div>
+          <div class="why-stat">
+            <div class="why-stat-num">8</div>
+            <div class="why-stat-label">Trusted Brands</div>
+          </div>
+          <div class="why-stat">
+            <div class="why-stat-num">10K+</div>
+            <div class="why-stat-label">Customers</div>
+          </div>
+        </div>
+        <a href="#contact" class="why-panel-cta">
+          Talk to us &nbsp;→
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section section-dark" id="contact">
+  <div class="sec-header">
+    <div class="sec-label">Get in Touch</div>
+    <h2 class="sec-title" style="color:#fff">Send Us an <em>Enquiry</em></h2>
+    <p class="sec-desc">Looking for a specific part or need a bulk quote? Fill the form below or call us directly — we usually respond the same day.</p>
+    <div class="rule" style="background:var(--gold)"></div>
+  </div>
+
+  <div class="contact-grid">
+    <div class="contact-info-block">
+      <div class="contact-row">
+        <div class="contact-icon">
+          <svg viewBox="0 0 16 16" fill="none" stroke="#C8880A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M8 1a5 5 0 0 1 5 5c0 4-5 9-5 9S3 10 3 6a5 5 0 0 1 5-5z"/><circle cx="8" cy="6" r="1.5"/>
+          </svg>
+        </div>
+        <div>
+          <div class="contact-key">Address</div>
+          <div class="contact-val">New Delhi, India</div>
+        </div>
+      </div>
+      <div class="contact-row">
+        <div class="contact-icon">
+          <svg viewBox="0 0 16 16" fill="none" stroke="#C8880A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M15 11.5v2a1.3 1.3 0 0 1-1.4 1.3 13 13 0 0 1-5.7-2 12.8 12.8 0 0 1-4-4 13 13 0 0 1-2-5.7A1.3 1.3 0 0 1 3.2 1.8h2a1.3 1.3 0 0 1 1.3 1.1 8.5 8.5 0 0 0 .46 1.86 1.3 1.3 0 0 1-.3 1.4L5.9 7c1 1.8 2.3 3.2 4 4l.86-.87a1.3 1.3 0 0 1 1.4-.3 8.5 8.5 0 0 0 1.86.46 1.3 1.3 0 0 1 1.1 1.32z"/>
+          </svg>
+        </div>
+        <div>
+          <div class="contact-key">Phone / WhatsApp</div>
+          <div class="contact-val"><a href="tel:+91XXXXXXXXXX">+91 XXXXX XXXXX</a></div>
+        </div>
+      </div>
+      <div class="contact-row">
+        <div class="contact-icon">
+          <svg viewBox="0 0 16 16" fill="none" stroke="#C8880A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="1" y="3" width="14" height="10" rx="1.5"/><polyline points="1,3 8,9 15,3"/>
+          </svg>
+        </div>
+        <div>
+          <div class="contact-key">Email</div>
+          <div class="contact-val"><a href="mailto:info@singhmotors.in">info@singhmotors.in</a></div>
+        </div>
+      </div>
+      <div class="contact-row">
+        <div class="contact-icon">
+          <svg viewBox="0 0 16 16" fill="none" stroke="#C8880A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="8" cy="8" r="6.5"/><polyline points="8,4 8,8 11,10"/>
+          </svg>
+        </div>
+        <div>
+          <div class="contact-key">Business Hours</div>
+          <div class="contact-val">Mon – Sat, 9:00 AM – 7:00 PM</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-form">
+      <div class="form-row-2">
+        <div class="form-group">
+          <label class="form-label">Your Name</label>
+          <input type="text" class="form-input" placeholder="Full name">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Phone / WhatsApp</label>
+          <input type="tel" class="form-input" placeholder="+91 XXXXX XXXXX">
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Part / Category Needed</label>
+        <select class="form-select">
+          <option value="">— Select a category —</option>
+          <option>Clutch Plates</option>
+          <option>Bearings</option>
+          <option>Pressure Plates</option>
+          <option>Release Bearings</option>
+          <option>Motor Parts</option>
+          <option>Transmission Parts</option>
+          <option>Other / Not sure</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Vehicle Details / Message</label>
+        <textarea class="form-textarea" placeholder="Vehicle make, model, year — or describe the part you're looking for..."></textarea>
+      </div>
+      <button class="btn-submit" type="button">Send Enquiry &nbsp;→</button>
+      <p class="form-note">We reply within a few hours on business days. You can also just call or WhatsApp us.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-main">
+    <div>
+      <div class="footer-logo-row">
+        <img src="1782304755576_image.png" alt="Singh Motors">
+        <div class="footer-brand-name"><span>Singh</span> Motors</div>
+      </div>
+      <p class="footer-tagline">Your trusted source for clutch plates, motor parts, and bearings in New Delhi. Quality parts, honest pricing — since 1995.</p>
+    </div>
+    <div>
+      <div class="footer-col-title">Products</div>
+      <ul class="footer-links">
+        <li><a href="#products">Clutch Plates</a></li>
+        <li><a href="#products">Bearings</a></li>
+        <li><a href="#products">Pressure Plates</a></li>
+        <li><a href="#products">Release Bearings</a></li>
+        <li><a href="#products">Motor Parts</a></li>
+        <li><a href="#products">Transmission Parts</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Company</div>
+      <ul class="footer-links">
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#brands">Brands We Stock</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+        <li><a href="#contact">Get a Quote</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Contact</div>
+      <ul class="footer-links">
+        <li><a href="#">New Delhi, India</a></li>
+        <li><a href="tel:+91XXXXXXXXXX">+91 XXXXX XXXXX</a></li>
+        <li><a href="mailto:info@singhmotors.in">info@singhmotors.in</a></li>
+        <li><a href="#">Mon–Sat &nbsp;9AM – 7PM</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copy">© 2026 Singh Motors. All rights reserved.</div>
+    <div class="footer-cats">Clutch Plates <span>·</span> Motor Parts <span>·</span> Bearings</div>
+  </div>
+</footer>
+
+</body>
+</html>
